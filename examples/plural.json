@@ -1,0 +1,61 @@
+{
+  "bundleId": "notification-counts",
+  "title": "Message branch coverage",
+  "context": "Identify the locale used by this retained build.",
+  "messages": [
+    {
+      "id": "items",
+      "branches": {
+        "one": "{count} item",
+        "few": "{count} items",
+        "many": "{count} items",
+        "other": "{count} items"
+      }
+    },
+    {
+      "id": "new",
+      "branches": {
+        "one": "{count} new message",
+        "few": "{count} new messages",
+        "many": "{count} new messages",
+        "other": "{count} new messages"
+      }
+    }
+  ],
+  "counts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    21,
+    100,
+    101,
+    102,
+    103,
+    1000000000
+  ],
+  "locales": [
+    {
+      "id": "english",
+      "label": "English",
+      "reference": "Build manifest en",
+      "locale": "en"
+    },
+    {
+      "id": "russian",
+      "label": "Russian",
+      "reference": "Build manifest ru",
+      "locale": "ru"
+    },
+    {
+      "id": "arabic",
+      "label": "Arabic",
+      "reference": "Build manifest ar",
+      "locale": "ar"
+    }
+  ]
+}

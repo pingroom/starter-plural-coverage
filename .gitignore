@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+/.pingroom/
+/.plural/
+/config.json
+/plural.json
+.DS_Store
